@@ -38,9 +38,6 @@ CHAPTER99_URL = (
     "https://hts.usitc.gov/reststop/file"
     "?release=currentRelease&filename=Chapter%2099"
 )
-FEED_RAW_BASE = os.environ.get(
-    "FEED_RAW_BASE", "https://raw.githubusercontent.com/maemi123/us-hts-feed"
-).rstrip("/")
 ROOT = Path(__file__).resolve().parent
 WORK = ROOT / "work"
 LATEST = ROOT / "latest.json"
@@ -166,7 +163,10 @@ def main() -> int:
     need_download = not (
         previous_release == name
         and (previous_files.get("export") or {}).get("sha256")
+        and (previous_files.get("export") or {}).get("urls")
         and (previous_files.get("chapter99") or {}).get("sha256")
+        and (previous_files.get("chapter99") or {}).get("urls")
+        and previous.get("data_commit")
     )
 
     files = previous_files
@@ -191,7 +191,6 @@ def main() -> int:
         files = {
             "export": {
                 "path": "hts-export.json",
-                "url": f"{FEED_RAW_BASE}/data/hts-export.json",
                 "bytes": export_info["bytes"],
                 "rows": rows,
                 "sha256": export_info["sha256"],
@@ -199,7 +198,6 @@ def main() -> int:
             },
             "chapter99": {
                 "path": "ch99.pdf",
-                "url": f"{FEED_RAW_BASE}/data/ch99.pdf",
                 "bytes": ch99_info["bytes"],
                 "sha256": ch99_info["sha256"],
                 "release": name,
