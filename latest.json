@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-17T01:01:48Z",
+  "ok": true,
+  "release": {
+    "name": "2026HTSRev24",
+    "description": "2026 HTS Revision 24",
+    "title": "Revision 24 (2026)",
+    "published": "2026-12-03",
+    "release_time": "12:59:00"
+  },
+  "files": {
+    "export": {
+      "path": "hts-export.json",
+      "url": "https://raw.githubusercontent.com/maemi123/us-hts-feed/data/hts-export.json",
+      "bytes": 12654408,
+      "rows": 35819,
+      "sha256": "39007812753ca8938aa48e16cbb6aa9efd26a3ddcaaf3a53586210e3403c5c60",
+      "release": "2026HTSRev24"
+    },
+    "chapter99": {
+      "path": "ch99.pdf",
+      "url": "https://raw.githubusercontent.com/maemi123/us-hts-feed/data/ch99.pdf",
+      "bytes": 14022135,
+      "sha256": "bad5ecd2342a066f2b5635c3ab20c2298d5d600b4b0d6ed1beeecc26a5444075",
+      "release": "2026HTSRev24"
+    }
+  },
+  "source_urls": {
+    "currentRelease": "https://hts.usitc.gov/reststop/currentRelease",
+    "releaseList": "https://hts.usitc.gov/reststop/releaseList",
+    "exportList": "https://hts.usitc.gov/reststop/exportList?from=0101&to=9999&format=JSON&styles=false",
+    "chapter99": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
+  },
+  "release_count": 187,
+  "downloaded": true,
+  "previous_release": null
+}
