@@ -1,0 +1,67 @@
+name: US HTS feed
+
+# Daily mirror of the USITC HTS current release for the clahor data_watch probe.
+# Runs on GitHub's US-hosted runner because hts.usitc.gov (Akamai) blocks the
+# server in China.  Public repository => free Actions minutes; only public
+# USITC data and a generic fetch script live here, no credentials.
+on:
+  schedule:
+    # UTC 04:15, before the server's data_watch run at 05:10 UTC.
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/fetch.yml
+      - fetch_us_hts.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-hts-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch metadata and HTS files
+        id: fetch
+        shell: bash
+        run: python3 fetch_us_hts.py
+
+      - name: Publish data branch
+        if: steps.fetch.outputs.need_publish == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/hts-data
+          mkdir -p /tmp/hts-data
+          cp work/hts-export.json work/ch99.pdf work/meta.json /tmp/hts-data/
+          cd /tmp/hts-data
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "data: ${{ steps.fetch.outputs.release }}"
+          cd "${GITHUB_WORKSPACE}"
+          git fetch /tmp/hts-data data
+          git push --force origin FETCH_HEAD:refs/heads/data
+
+      - name: Commit heartbeat to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          if git diff --cached --quiet; then
+            echo "latest.json unchanged"
+            exit 0
+          fi
+          git commit -m "chore: HTS feed ${{ steps.fetch.outputs.release }} [skip ci]"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
