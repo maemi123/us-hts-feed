@@ -47,9 +47,29 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -q -m "data: ${{ steps.fetch.outputs.release }}"
+          DATA_SHA=$(git rev-parse HEAD)
           cd "${GITHUB_WORKSPACE}"
           git fetch /tmp/hts-data data
           git push --force origin FETCH_HEAD:refs/heads/data
+          DATA_SHA="$DATA_SHA" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          path = Path("latest.json")
+          doc = json.loads(path.read_text(encoding="utf-8"))
+          sha = os.environ["DATA_SHA"]
+          doc["data_commit"] = sha
+          for key, filename in (("export", "hts-export.json"), ("chapter99", "ch99.pdf")):
+              entry = doc["files"][key]
+              entry["urls"] = [
+                  f"https://testingcf.jsdelivr.net/gh/maemi123/us-hts-feed@{sha}/{filename}",
+                  f"https://gcore.jsdelivr.net/gh/maemi123/us-hts-feed@{sha}/{filename}",
+                  f"https://raw.githubusercontent.com/maemi123/us-hts-feed/{sha}/{filename}",
+              ]
+          path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("data commit:", sha)
+          PY
 
       - name: Commit heartbeat to main
         shell: bash
