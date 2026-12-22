@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T11:52:23Z",
+  "checked_at": "2026-12-22T11:40:05Z",
   "ok": true,
   "release": {
     "name": "2026HTSRev24",
@@ -16,9 +16,9 @@
       "sha256": "39007812753ca8938aa48e16cbb6aa9efd26a3ddcaaf3a53586210e3403c5c60",
       "release": "2026HTSRev24",
       "urls": [
-        "https://testingcf.jsdelivr.net/gh/maemi123/us-hts-feed@7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/hts-export.json",
-        "https://gcore.jsdelivr.net/gh/maemi123/us-hts-feed@7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/hts-export.json",
-        "https://raw.githubusercontent.com/maemi123/us-hts-feed/7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/hts-export.json"
+        "https://testingcf.jsdelivr.net/gh/maemi123/us-hts-feed@226ec9a546b7779c09aa37ec8e3ad97647d8adf7/hts-export.json",
+        "https://gcore.jsdelivr.net/gh/maemi123/us-hts-feed@226ec9a546b7779c09aa37ec8e3ad97647d8adf7/hts-export.json",
+        "https://raw.githubusercontent.com/maemi123/us-hts-feed/226ec9a546b7779c09aa37ec8e3ad97647d8adf7/hts-export.json"
       ]
     },
     "chapter99": {
@@ -27,9 +27,9 @@
       "sha256": "bad5ecd2342a066f2b5635c3ab20c2298d5d600b4b0d6ed1beeecc26a5444075",
       "release": "2026HTSRev24",
       "urls": [
-        "https://testingcf.jsdelivr.net/gh/maemi123/us-hts-feed@7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/ch99.pdf",
-        "https://gcore.jsdelivr.net/gh/maemi123/us-hts-feed@7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/ch99.pdf",
-        "https://raw.githubusercontent.com/maemi123/us-hts-feed/7085fb30f30bed7bd90fb28be81a8da6b3fdad1d/ch99.pdf"
+        "https://testingcf.jsdelivr.net/gh/maemi123/us-hts-feed@226ec9a546b7779c09aa37ec8e3ad97647d8adf7/ch99.pdf",
+        "https://gcore.jsdelivr.net/gh/maemi123/us-hts-feed@226ec9a546b7779c09aa37ec8e3ad97647d8adf7/ch99.pdf",
+        "https://raw.githubusercontent.com/maemi123/us-hts-feed/226ec9a546b7779c09aa37ec8e3ad97647d8adf7/ch99.pdf"
       ]
     }
   },
@@ -40,6 +40,7 @@
     "chapter99": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
   },
   "release_count": 187,
-  "downloaded": false,
-  "previous_release": "2026HTSRev24"
+  "downloaded": true,
+  "previous_release": "2026HTSRev24",
+  "data_commit": "226ec9a546b7779c09aa37ec8e3ad97647d8adf7"
 }
