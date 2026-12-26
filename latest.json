@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T11:34:16Z",
+  "checked_at": "2026-12-26T11:00:59Z",
   "ok": true,
   "release": {
     "name": "2026HTSRev24",
@@ -40,7 +40,6 @@
     "chapter99": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099"
   },
   "release_count": 187,
-  "downloaded": true,
-  "previous_release": "2026HTSRev24",
-  "data_commit": "a3f593c08183c4f0207d8b019f063301acb4f2e5"
+  "downloaded": false,
+  "previous_release": "2026HTSRev24"
 }
