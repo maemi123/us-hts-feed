@@ -1,0 +1,57 @@
+name: MX DOF feed
+
+# Daily mirror of Mexico's DOF foreign-trade notices for clahor's data_watch.
+# DOF (dof.gob.mx) returns 504 to the GitHub runner and is unreachable from the
+# server in China.  SIDOF (sidof.segob.gob.mx), the official DOF information
+# system, answers the runner with JSON tables of contents and full note HTML.
+# Only public data; no credentials; the AI triage runs on clahor's server.
+on:
+  schedule:
+    # 22:15 and 08:15 Mexico City (UTC-6), after the vespertina / matutina edition.
+    - cron: '15 4,14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - dof/fetch_dof.py
+      - dof/README.md
+      - .github/workflows/dof-fetch.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mx-dof-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch SIDOF notices
+        run: python3 dof/fetch_dof.py
+
+      - name: Commit feed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dof
+          if git diff --cached --quiet; then
+            echo "DOF feed unchanged"
+            exit 0
+          fi
+          git commit -m "chore: DOF feed $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push raced with another run, rebasing ($attempt/3)"
+            git pull --rebase origin main
+            sleep 3
+          done
+          echo "failed to push DOF feed after 3 attempts" >&2
+          exit 1
