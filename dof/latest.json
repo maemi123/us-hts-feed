@@ -1,0 +1,256 @@
+{
+  "ok": true,
+  "source": "SIDOF (sidof.segob.gob.mx)",
+  "fetched_at": "2026-12-30T06:37:47.734817+00:00",
+  "count": 16,
+  "items": [
+    {
+      "id": 5809162,
+      "date": "2026-12-29",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "branch": "PE",
+      "title": "Acuerdo por el que se actualiza la nomenclatura de diversas Normas Oficiales Mexicanas de la Secretaría de Agricultura y Desarrollo Rural.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809162&fecha=29/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809162",
+      "text_file": "dof/notices/5809162.json",
+      "text_chars": 7414,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:45.607557+00:00"
+    },
+    {
+      "id": 5809160,
+      "date": "2026-12-29",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se modifica el diverso por el que se dan a conocer los formatos que deberán utilizarse para realizar trámites ante la Secretaría de Economía, el Centro Nacional de Metrología, el Servicio Geológico Mexicano, el Fideicomiso de Fomento Minero y la Procuraduría Federal del Consumidor.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809160&fecha=29/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809160",
+      "text_file": "dof/notices/5809160.json",
+      "text_chars": 15549,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:42.966460+00:00"
+    },
+    {
+      "id": 5809159,
+      "date": "2026-12-29",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo que modifica el diverso por el que la Secretaría de Economía emite reglas y criterios de carácter general en materia de comercio exterior.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809159&fecha=29/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809159",
+      "text_file": "dof/notices/5809159.json",
+      "text_chars": 6912,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:42.029575+00:00"
+    },
+    {
+      "id": 5809157,
+      "date": "2026-12-29",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ENERGIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se modifican diversos artículos transitorios de la Norma Oficial Mexicana NOM-001-CRE/SCFI-2019, Sistemas de medición de energía eléctrica-Medidores y transformadores de medida-Especificaciones metrológicas, métodos de prueba y procedimiento para la evaluación de la conformidad.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809157&fecha=29/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809157",
+      "text_file": "dof/notices/5809157.json",
+      "text_chars": 15388,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:41.222455+00:00"
+    },
+    {
+      "id": 5809155,
+      "date": "2026-12-29",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809155",
+      "text_file": "dof/notices/5809155.json",
+      "text_chars": 1906250,
+      "truncated": true,
+      "fetched_at": "2026-12-30T06:37:39.593607+00:00"
+    },
+    {
+      "id": 5809121,
+      "date": "2026-12-28",
+      "edition": "vespertina",
+      "agency": "PRESIDENCIA DE LA REPUBLICA",
+      "branch": "PE",
+      "title": "Decreto por el que se modifica el diverso por el que se exenta el pago de arancel de importación y se otorgan facilidades administrativas a diversas mercancías de la canasta básica y de consumo básico de las familias.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809121&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809121",
+      "text_file": "dof/notices/5809121.json",
+      "text_chars": 20039,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:24.370564+00:00"
+    },
+    {
+      "id": 5809065,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "BANCO DE MEXICO",
+      "branch": "OA",
+      "title": "Circular 17/2026 dirigida a las instituciones de crédito, las sociedades financieras de objeto múltiple reguladas que mantengan vínculos patrimoniales con instituciones de crédito y la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, relativa a las Modificaciones a la Circular 3/2012 (Anexo 20).",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809065&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809065",
+      "text_file": "dof/notices/5809065.json",
+      "text_chars": 6806,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:22.932626+00:00"
+    },
+    {
+      "id": 5809036,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Actualización de las cuotas relativas a las inversiones en las obras y trabajos mineros, y para el valor de los productos minerales obtenidos.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809036&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809036",
+      "text_file": "dof/notices/5809036.json",
+      "text_chars": 3225,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:21.960842+00:00"
+    },
+    {
+      "id": 5809035,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se emiten los Lineamientos para la organización y funcionamiento de los Comités Mexicanos para la atención a Organismos Internacionales y Regionales de Normalización.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809035&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809035",
+      "text_file": "dof/notices/5809035.json",
+      "text_chars": 61571,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:21.104040+00:00"
+    },
+    {
+      "id": 5809034,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se da a conocer el Noveno Protocolo Adicional al Apéndice I \"Sobre el Comercio en el Sector Automotor entre la Argentina y México\" del Acuerdo de Complementación Económica No. 55 celebrado entre el MERCOSUR y los Estados Unidos Mexicanos.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809034&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809034",
+      "text_file": "dof/notices/5809034.json",
+      "text_chars": 84459,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:20.036150+00:00"
+    },
+    {
+      "id": 5809033,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se da a conocer la actualización de los montos establecidos en los artículos 1067 Bis fracción II, 1253 fracción VI, 1339, 1340, 1390 Bis 33 y 1390 Ter 1 del Código de Comercio.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809033&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809033",
+      "text_file": "dof/notices/5809033.json",
+      "text_chars": 3935,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:16.948355+00:00"
+    },
+    {
+      "id": 5809032,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Acuerdo por el que se da a conocer el factor de actualización a los ingresos totales anuales de una sociedad por acciones simplificada, conforme a lo dispuesto en el artículo 260 de la Ley General de Sociedades Mercantiles.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809032&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809032",
+      "text_file": "dof/notices/5809032.json",
+      "text_chars": 4892,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:16.209753+00:00"
+    },
+    {
+      "id": 5809030,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se da a conocer los días de suspensión de labores correspondiente al año 2027 de la Casa de Moneda de México.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809030&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809030",
+      "text_file": "dof/notices/5809030.json",
+      "text_chars": 2950,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:15.408902+00:00"
+    },
+    {
+      "id": 5809029,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se modifican las Reglas Generales para la Aplicación del Estímulo Fiscal a Proyectos de Inversión en la Producción y Distribución Cinematográfica Nacional.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809029&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809029",
+      "text_file": "dof/notices/5809029.json",
+      "text_chars": 7101,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:14.705905+00:00"
+    },
+    {
+      "id": 5809028,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Notificación mediante la cual se da a conocer el inicio del procedimiento administrativo para emitir la Declaratoria de Sujeción al Régimen de Dominio Público de la Federación, respecto de las fracciones de terreno del inmueble Federal que se señala, por encontrarse en el supuesto de lo establecido en el artículo 29 fracción IV, en relación con los artículos 6 fracción VI y 7 fracción XI, todos de la Ley General de Bienes Nacionales.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809028&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809028",
+      "text_file": "dof/notices/5809028.json",
+      "text_chars": 5637,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:13.899538+00:00"
+    },
+    {
+      "id": 5809027,
+      "date": "2026-12-28",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se deja sin efectos el diverso Acuerdo mediante el cual se destinó a la entonces Promotora de la Industria Chihuahuense, organismo público descentralizado del Gobierno del Estado de Chihuahua, sectorizado a la Secretaría de Economía, una fracción de terreno con superficie de 480,665.32 metros cuadrados, ubicada en la calle Vicente Guerrero número 8830, Fraccionamiento Las Quintas, en el Municipio de Ciudad Juárez, Estado de Chihuahua, actualmente denominada Promotora para el Desarrollo Económico de Chihuahua, organismo público descentralizado del Gobierno del Estado de Chihuahua.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809027&fecha=28/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809027",
+      "text_file": "dof/notices/5809027.json",
+      "text_chars": 9618,
+      "truncated": false,
+      "fetched_at": "2026-12-30T06:37:12.940902+00:00"
+    }
+  ],
+  "days": {
+    "2026-12-26": {
+      "matched": 0
+    },
+    "2026-12-27": {
+      "matched": 0
+    },
+    "2026-12-28": {
+      "matched": 11
+    },
+    "2026-12-29": {
+      "matched": 5
+    },
+    "2026-12-30": {
+      "matched": 0
+    }
+  },
+  "errors": [
+    {
+      "id": 5809324,
+      "date": "2026-12-29",
+      "error": "ValueError: empty note text"
+    }
+  ]
+}
