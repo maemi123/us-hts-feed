@@ -1,9 +1,107 @@
 {
   "ok": true,
   "source": "SIDOF (sidof.segob.gob.mx)",
-  "fetched_at": "2026-12-30T20:46:31.105960+00:00",
-  "count": 30,
+  "fetched_at": "2026-12-31T12:18:10.762391+00:00",
+  "count": 37,
   "items": [
+    {
+      "id": 5809992,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE ECONOMIA",
+      "branch": "PE",
+      "title": "Resolución final del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importaciones de sosa cáustica líquida originarias de los Estados Unidos de América, independientemente del país de procedencia.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809992&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809992",
+      "text_file": "dof/notices/5809992.json",
+      "text_chars": 317219,
+      "truncated": true,
+      "fetched_at": "2026-12-31T12:18:09.902900+00:00"
+    },
+    {
+      "id": 5809990,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se dan a conocer al público en general los días inhábiles del año 2027, para efectos de los actos y procedimientos administrativos que se tramiten ante el Instituto de Administración y Avalúos de Bienes Nacionales.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809990&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809990",
+      "text_file": "dof/notices/5809990.json",
+      "text_chars": 5694,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:07.463914+00:00"
+    },
+    {
+      "id": 5809989,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809989&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809989",
+      "text_file": "dof/notices/5809989.json",
+      "text_chars": 3846,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:06.660066+00:00"
+    },
+    {
+      "id": 5809988,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809988&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809988",
+      "text_file": "dof/notices/5809988.json",
+      "text_chars": 3668,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:05.640144+00:00"
+    },
+    {
+      "id": 5809987,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809987&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809987",
+      "text_file": "dof/notices/5809987.json",
+      "text_chars": 8700,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:04.736635+00:00"
+    },
+    {
+      "id": 5809986,
+      "date": "2026-12-31",
+      "edition": "matutina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809986&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809986",
+      "text_file": "dof/notices/5809986.json",
+      "text_chars": 4080,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:03.436223+00:00"
+    },
+    {
+      "id": 5809977,
+      "date": "2026-12-30",
+      "edition": "vespertina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Anexo 2 de la Resolución Miscelánea Fiscal para 2027, publicada el 29 de diciembre de 2026 en edición vespertina.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809977&fecha=30/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5809977",
+      "text_file": "dof/notices/5809977.json",
+      "text_chars": 169,
+      "truncated": false,
+      "fetched_at": "2026-12-31T12:18:01.485978+00:00"
+    },
     {
       "id": 5809930,
       "date": "2026-12-30",
@@ -426,9 +524,6 @@
     }
   ],
   "days": {
-    "2026-12-26": {
-      "matched": 0
-    },
     "2026-12-27": {
       "matched": 0
     },
@@ -439,7 +534,10 @@
       "matched": 5
     },
     "2026-12-30": {
-      "matched": 14
+      "matched": 15
+    },
+    "2026-12-31": {
+      "matched": 6
     }
   },
   "errors": [
