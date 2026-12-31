@@ -44,7 +44,11 @@ HEADERS = {
 MEXICO_TZ = timezone(timedelta(hours=-6))  # Mexico City has no DST since 2022
 INITIAL_FROM = date(2025, 1, 1)
 LOOKBACK_DAYS = 7
-TEXT_LIMIT = 160_000
+#: v1 cut the text at 160 000 chars, which dropped the operative RESUELVE
+#: section of 53 long resolutions (initiation / preliminary / final).  v2 keeps
+#: the whole note; records written by v1 that were truncated are re-fetched.
+EXTRACT_VERSION = 2
+TEXT_LIMIT = 900_000
 MAX_ERRORS_KEPT = 40
 NOTES_DIR = Path("dof/remedy")
 INDEX_PATH = Path("dof/remedy.json")
@@ -137,18 +141,30 @@ def official_url(note_id: int, day: date) -> str:
     )
 
 
-def load_existing() -> dict[str, dict[str, Any]]:
+def _is_current(doc: dict[str, Any]) -> bool:
+    """A record is reusable when written by this extractor or never truncated."""
+    if doc.get("extract_version") == EXTRACT_VERSION:
+        return True
+    return not doc.get("truncated")
+
+
+def load_existing() -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]]]:
     items: dict[str, dict[str, Any]] = {}
+    stale: list[dict[str, Any]] = []
     if not NOTES_DIR.exists():
-        return items
+        return items, stale
     for path in NOTES_DIR.glob("*.json"):
         try:
             doc = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        if isinstance(doc, dict) and doc.get("id") and isinstance(doc.get("text"), str):
+        if not (isinstance(doc, dict) and doc.get("id") and isinstance(doc.get("text"), str)):
+            continue
+        if _is_current(doc):
             items[str(doc["id"])] = doc
-    return items
+        else:
+            stale.append(doc)
+    return items, stale
 
 
 def save_note(record: dict[str, Any]) -> None:
@@ -182,6 +198,7 @@ def fetch_note(stub: dict[str, Any]) -> dict[str, Any]:
         "sidof_url": f"https://sidof.segob.gob.mx/notas/{stub['id']}",
         "text_chars": len(text),
         "truncated": truncated,
+        "extract_version": EXTRACT_VERSION,
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "text": text[:TEXT_LIMIT],
     }
@@ -316,12 +333,42 @@ def resolve_range(existing: dict[str, dict[str, Any]], today: date) -> tuple[dat
     return max(start, INITIAL_FROM), end
 
 
+def refresh_stale(stale: list[dict[str, Any]], existing: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """Re-fetch notes saved by an older extractor (v1 truncated the tail)."""
+    errors: list[dict[str, Any]] = []
+    for doc in stale:
+        stub = {
+            "id": int(doc["id"]),
+            "date": str(doc.get("date") or ""),
+            "edition": doc.get("edition"),
+            "agency": doc.get("agency"),
+            "branch": doc.get("branch"),
+            "title": doc.get("title"),
+        }
+        try:
+            record = fetch_note(stub)
+            save_note(record)
+            existing[str(stub["id"])] = record
+            time.sleep(0.25)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(
+                {
+                    "id": stub["id"],
+                    "date": stub["date"],
+                    "error": f"refresh: {type(exc).__name__}: {exc}",
+                }
+            )
+    return errors
+
+
 def main() -> int:
     today = datetime.now(MEXICO_TZ).date()
-    existing = load_existing()
+    existing, stale = load_existing()
+    before_refresh = len(existing)
+    errors: list[dict[str, Any]] = refresh_stale(stale, existing)
+    refreshed = len(existing) - before_refresh
     run_from, run_to = resolve_range(existing, today)
     days: dict[str, dict[str, Any]] = {}
-    errors: list[dict[str, Any]] = []
     scanned = ok_days = new_notes = 0
     fail_streak = 0
     day = run_from
@@ -373,6 +420,7 @@ def main() -> int:
                 "scanned_days": ok_days,
                 "count": index["count"],
                 "new_notes": new_notes,
+                "refreshed": refreshed,
                 "errors": len(errors),
             },
             ensure_ascii=False,
