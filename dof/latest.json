@@ -1,9 +1,37 @@
 {
   "ok": true,
   "source": "SIDOF (sidof.segob.gob.mx)",
-  "fetched_at": "2026-12-31T12:18:10.762391+00:00",
-  "count": 37,
+  "fetched_at": "2026-12-31T20:55:46.597989+00:00",
+  "count": 39,
   "items": [
+    {
+      "id": 5810082,
+      "date": "2026-12-31",
+      "edition": "vespertina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Acuerdo por el que se emiten las Disposiciones de carácter general para la aplicación de los artículos 151, fracción VII y 154, párrafo segundo, fracciones I y II, a que hace referencia el artículo segundo Transitorio de la Ley Aduanera.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810082&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5810082",
+      "text_file": "dof/notices/5810082.json",
+      "text_chars": 71207,
+      "truncated": false,
+      "fetched_at": "2026-12-31T20:55:45.743861+00:00"
+    },
+    {
+      "id": 5810081,
+      "date": "2026-12-31",
+      "edition": "vespertina",
+      "agency": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "branch": "PE",
+      "title": "Resolución por la que se autoriza la constitución de una Empresa de Participación Estatal Mayoritaria, denominada \"Industria Naval Nacional de México\", S.A.P.I. de C.V., agrupada en el sector coordinado por la Secretaría de Marina.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810081&fecha=31/12/2026",
+      "sidof_url": "https://sidof.segob.gob.mx/notas/5810081",
+      "text_file": "dof/notices/5810081.json",
+      "text_chars": 16192,
+      "truncated": false,
+      "fetched_at": "2026-12-31T20:55:43.517137+00:00"
+    },
     {
       "id": 5809992,
       "date": "2026-12-31",
@@ -537,7 +565,7 @@
       "matched": 15
     },
     "2026-12-31": {
-      "matched": 6
+      "matched": 8
     }
   },
   "errors": [
