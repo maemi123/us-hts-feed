@@ -1,0 +1,68 @@
+name: MX DOF remedy feed
+
+# Trade-remedy notices (antidumping / cuotas compensatorias) published by
+# Mexico's Secretaría de Economía in the DOF, mirrored through SIDOF because
+# dof.gob.mx is unreachable from both the GitHub runner and the clahor server.
+# Kept notices live in dof/remedy/<id>.json forever (an investigation runs for
+# 1–2 years); dof/remedy.json is the metadata index read by data_watch.
+on:
+  schedule:
+    # 22:25 and 08:25 Mexico City (UTC-6), just after the main dof-fetch run.
+    - cron: '25 4,14 * * *'
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'Start date YYYY-MM-DD (empty = automatic)'
+        required: false
+        default: ''
+      to:
+        description: 'End date YYYY-MM-DD (empty = today)'
+        required: false
+        default: ''
+  push:
+    branches: [main]
+    paths:
+      - dof/fetch_dof_remedy.py
+      - .github/workflows/dof-remedy.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mx-dof-remedy
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch SIDOF trade-remedy notices
+        env:
+          REMEDY_FROM: ${{ github.event.inputs.from }}
+          REMEDY_TO: ${{ github.event.inputs.to }}
+        run: python3 dof/fetch_dof_remedy.py
+
+      - name: Commit remedy feed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dof/remedy dof/remedy.json
+          if git diff --cached --quiet; then
+            echo "DOF remedy feed unchanged"
+            exit 0
+          fi
+          git commit -m "chore: DOF remedy feed $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push raced with another run, rebasing ($attempt/3)"
+            git pull --rebase origin main
+            sleep 3
+          done
+          echo "failed to push DOF remedy feed after 3 attempts" >&2
+          exit 1
